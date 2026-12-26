@@ -1,0 +1,89 @@
+@import "tailwindcss" source("..");
+
+@theme inline {
+  --font-sans: var(--font-poppins), "Poppins", system-ui, sans-serif;
+}
+
+@theme {
+  --color-noche: #010626;
+  --color-marino: #162759;
+  --color-azul: #3258a6;
+  --color-celeste: #79aef2;
+  --color-celeste-claro: #91c5f2;
+  --color-azul-ti: #015ae5;
+  --color-azul-ti-oscuro: #014bbf;
+  --color-cuerpo: #3a4466;
+  --color-secundario: #5b6478;
+  --color-pagina: #f5f8fd;
+  --color-tinte: #eaf2fd;
+  --color-campo: #fafcff;
+  --color-superficie: #ffffff;
+  --color-borde: #dce5f2;
+  --color-borde-campo: #7a879e;
+  --color-exito: #1e7a4c;
+  --color-exito-fondo: #e7f4ec;
+  --color-alerta: #8a5300;
+  --color-alerta-fondo: #fff3df;
+  --color-error: #b3261e;
+  --color-error-oscuro: #93201a;
+  --color-error-fondo: #fdecea;
+  --color-gris-fondo: #eceef2;
+  --color-gris-texto: #4b5263;
+
+  --radius-campo: 10px;
+  --radius-boton: 12px;
+  --radius-tarjeta: 14px;
+  --radius-bloque: 22px;
+
+  --text-xs: 12px;
+  --text-xs--line-height: 18px;
+  --text-sm: 14px;
+  --text-sm--line-height: 21px;
+  --text-base: 16px;
+  --text-base--line-height: 22px;
+  --text-lg: 17px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 30px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 56px;
+  --tracking-tight: -0.02em;
+
+  /* max-sm equivale a «hasta 560px» y max-lg a «hasta 960px». */
+  --breakpoint-sm: 35.0625rem;
+  --breakpoint-lg: 60.0625rem;
+
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: ease;
+
+  --animate-pulso: pulso 1s ease-in-out infinite alternate;
+
+  @keyframes pulso {
+    from {
+      opacity: 0.35;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-marino);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

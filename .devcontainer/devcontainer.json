@@ -1,0 +1,23 @@
+{
+  "name": "Mesa de Ayuda TI · Frontend U4-P1",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [
+    3000,
+    8000
+  ],
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "jguerrag-7/ict_helpdesk_backend_u4p1": {
+          "permissions": {
+            "contents": "read"
+          }
+        }
+      }
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3-venv"
+}
