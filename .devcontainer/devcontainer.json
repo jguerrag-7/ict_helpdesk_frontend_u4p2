@@ -11,7 +11,7 @@
   "customizations": {
     "codespaces": {
       "repositories": {
-        "jguerrag-7/ict_helpdesk_backend_u4p1": {
+        "jguerrag-7/ict_helpdesk_backend_u4p2": {
           "permissions": {
             "contents": "read"
           }
