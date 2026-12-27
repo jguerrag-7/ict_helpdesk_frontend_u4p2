@@ -1,17 +1,17 @@
-# J&G Mesa de Ayuda TI · Frontend · Práctica U4-P1
+# J&G Mesa de Ayuda TI · Frontend · Práctica U4-P2
 
-Proyecto base de la práctica U4-P1.
+Proyecto base de la práctica U4-P2.
 
 ## Requisitos
 
 - Node.js 24
-- Backend `ict_helpdesk_backend_u4p1` en ejecución en `http://localhost:8000`
+- Backend `ict_helpdesk_backend_u4p2` en ejecución en `http://localhost:8000`
 
 ## Instalación
 
 ```bash
-git clone <url-del-repositorio> ict_helpdesk_frontend_u4p1
-cd ict_helpdesk_frontend_u4p1
+git clone <url-del-repositorio> ict_helpdesk_frontend_u4p2
+cd ict_helpdesk_frontend_u4p2
 cp .env.example .env.local
 npm install
 ```
@@ -22,7 +22,7 @@ Si la computadora no puede ejecutar Docker Desktop: en GitHub, **Code → Codesp
 
 ```bash
 cd /workspaces
-git clone https://github.com/jguerrag-7/ict_helpdesk_backend_u4p1.git
+git clone https://github.com/jguerrag-7/ict_helpdesk_backend_u4p2.git
 ```
 
 Después, en otra terminal, seguir aquí desde `cp .env.example .env.local`.
