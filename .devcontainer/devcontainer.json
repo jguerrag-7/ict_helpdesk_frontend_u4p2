@@ -1,23 +1,14 @@
 {
   "name": "Mesa de Ayuda TI · Frontend U4-P2",
-  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24-bookworm",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
   },
   "forwardPorts": [
     3000,
     8000
   ],
-  "customizations": {
-    "codespaces": {
-      "repositories": {
-        "jguerrag-7/ict_helpdesk_backend_u4p2": {
-          "permissions": {
-            "contents": "read"
-          }
-        }
-      }
-    }
-  },
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3-venv"
 }

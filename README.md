@@ -5,27 +5,24 @@ Proyecto base de la práctica U4-P2.
 ## Requisitos
 
 - Node.js 24
-- Backend `ict_helpdesk_backend_u4p2` en ejecución en `http://localhost:8000`
+- Servidor de la carpeta `servidor` en ejecución en `http://localhost:8000`, como indica su README
 
 ## Instalación
 
+Descomprimir `inicio-U4P2.zip` y abrir una terminal en la carpeta `cliente`:
+
 ```bash
-git clone <url-del-repositorio> ict_helpdesk_frontend_u4p2
-cd ict_helpdesk_frontend_u4p2
 cp .env.example .env.local
 npm install
 ```
 
 ## GitHub Codespaces
 
-Si la computadora no puede ejecutar Docker Desktop: en GitHub, **Code → Codespaces → Create codespace on main**. El servidor se ejecuta en el mismo codespace; clonarlo en una terminal y seguir su README desde `cp .env.example .env`:
+Si la computadora no puede ejecutar Docker Desktop, el servidor y el cliente se ejecutan en el mismo codespace. El servidor ya viene en el ZIP.
 
-```bash
-cd /workspaces
-git clone https://github.com/jguerrag-7/ict_helpdesk_backend_u4p2.git
-```
-
-Después, en otra terminal, seguir aquí desde `cp .env.example .env.local`.
+1. Subir el ZIP a un repositorio propio, crear el codespace y encender el servidor, como indica el README de la carpeta `servidor`.
+2. En otra terminal, en la carpeta `cliente`, seguir los pasos de instalación desde `cp .env.example .env.local`.
+3. Después de `npm run dev`, abrir el cliente desde la pestaña **Ports**, puerto 3000.
 
 ## Desarrollo
 
